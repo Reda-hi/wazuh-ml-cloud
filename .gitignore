@@ -1,3 +1,5 @@
 __pycache__/
 *.py[cod]
 *.pyc
+venv/
+data/features*.csv
