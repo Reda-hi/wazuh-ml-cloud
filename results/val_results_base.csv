@@ -1,0 +1,24 @@
+model,params,val_pr_auc
+random_forest,"{""max_depth"": 16, ""min_samples_leaf"": 3, ""n_estimators"": 200}",0.9789814308280951
+random_forest,"{""max_depth"": null, ""min_samples_leaf"": 3, ""n_estimators"": 200}",0.9784709304046644
+random_forest,"{""max_depth"": null, ""min_samples_leaf"": 3, ""n_estimators"": 400}",0.9782630835019334
+random_forest,"{""max_depth"": 16, ""min_samples_leaf"": 3, ""n_estimators"": 400}",0.9782618556593277
+random_forest,"{""max_depth"": null, ""min_samples_leaf"": 1, ""n_estimators"": 200}",0.9773797455414642
+random_forest,"{""max_depth"": 16, ""min_samples_leaf"": 1, ""n_estimators"": 200}",0.9772444824402514
+random_forest,"{""max_depth"": null, ""min_samples_leaf"": 1, ""n_estimators"": 400}",0.977119670375659
+random_forest,"{""max_depth"": 16, ""min_samples_leaf"": 1, ""n_estimators"": 400}",0.976985871086348
+random_forest,"{""max_depth"": 16, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.9727803350509537
+random_forest,"{""max_depth"": null, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.9720236975684924
+random_forest,"{""max_depth"": null, ""min_samples_leaf"": 5, ""n_estimators"": 400}",0.9700858927037559
+random_forest,"{""max_depth"": 16, ""min_samples_leaf"": 5, ""n_estimators"": 400}",0.970055947878388
+random_forest,"{""max_depth"": 8, ""min_samples_leaf"": 3, ""n_estimators"": 200}",0.9666838385080655
+random_forest,"{""max_depth"": 8, ""min_samples_leaf"": 3, ""n_estimators"": 400}",0.963348424482789
+random_forest,"{""max_depth"": 8, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.959398057361064
+random_forest,"{""max_depth"": 8, ""min_samples_leaf"": 5, ""n_estimators"": 400}",0.9558052641234138
+random_forest,"{""max_depth"": 8, ""min_samples_leaf"": 1, ""n_estimators"": 200}",0.9482195685257048
+random_forest,"{""max_depth"": 8, ""min_samples_leaf"": 1, ""n_estimators"": 400}",0.9452032581716281
+logreg,"{""clf__C"": 10}",0.8227907837497842
+logreg,"{""clf__C"": 1}",0.8223997695113516
+logreg,"{""clf__C"": 100}",0.8223708387901403
+logreg,"{""clf__C"": 0.1}",0.8167148693502528
+logreg,"{""clf__C"": 0.01}",0.7729911917040228
