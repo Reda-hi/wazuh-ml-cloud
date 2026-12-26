@@ -54,3 +54,17 @@
     <description>REF enumeration : $(account)</description>
   </rule>
 </group>
+
+<group name="cloudsim_ml,">
+  <rule id="100200" level="3">
+    <decoded_as>json</decoded_as>
+    <field name="log_source" type="pcre2">^cloudsim-ml$</field>
+    <description>ML prediction recue : $(window_id) score $(ml_score)</description>
+  </rule>
+
+  <rule id="100201" level="12">
+    <if_sid>100200</if_sid>
+    <field name="ml_pred" type="pcre2">^1$</field>
+    <description>ML fenetre suspecte : $(window_id) score $(ml_score)</description>
+  </rule>
+</group>
