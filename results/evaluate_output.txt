@@ -1,0 +1,281 @@
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+/home/persephone/wazuh-ml-cloud/src/evaluate.py:60: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  & (ws < r[en]) & (ws + pd.Timedelta(minutes=5) > r[st]))
+Checksums OK: model and threshold are the frozen ones.
+Test windows: 5618  positives: 100  threshold: 0.3395  model: random_forest_v1
+
+=== TEST RESULTS (frozen model, frozen threshold) ===
+PR-AUC=0.9658  ROC-AUC=0.9938
+TP=96  FP=34  FN=4  TN=5484
+precision=0.738  recall=0.960  F1=0.835
+(validation was: precision=0.806  recall=0.978)
+
+Recall per scenario:
+                     windows  detected  recall
+scenario                                      
+bucket_enumeration        21        20   0.952
+compromised_account       23        21   0.913
+mass_download             38        38   1.000
+off_hours_access          18        17   0.944
+
+Recall per scenario and variant:
+                                  windows  detected  recall
+scenario            variant                                
+bucket_enumeration  loud                9         9   1.000
+                    quiet              12        11   0.917
+compromised_account standard           23        21   0.913
+mass_download       burst              14        14   1.000
+                    low_and_slow       24        24   1.000
+off_hours_access    standard           18        17   0.944
+
+False positives: 34
+by account:
+account
+svc-analytics     4
+svc-backup        1
+svc-billing      18
+svc-monitor       2
+svc-reporting     2
+svc-web           7
+by day:
+day
+2026-12-01    22
+2026-12-02     2
+2026-12-03     4
+2026-12-04     3
+2026-12-05     3
+5 highest-scoring false positives:
+                     window_id  score  n_requests  log_bytes
+svc-analytics@2026-12-01T15:00  0.620          31     18.061
+  svc-monitor@2026-12-05T12:20  0.540          11      0.000
+      svc-web@2026-12-03T12:05  0.519          14     14.223
+      svc-web@2026-12-01T11:00  0.487          15     14.505
+      svc-web@2026-12-02T16:35  0.478          17     13.987
+
+False negatives: 4
+                     window_id            scenario  score  n_requests  log_bytes
+svc-analytics@2026-12-01T02:10    off_hours_access  0.033           6     15.538
+svc-analytics@2026-12-05T18:55 compromised_account  0.003           1      0.000
+svc-analytics@2026-12-05T20:40  bucket_enumeration  0.001           1      0.000
+svc-reporting@2026-12-05T19:15 compromised_account  0.232           2      0.000
+
+Saved results/test_predictions.csv and results/test_metrics.json

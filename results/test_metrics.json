@@ -1,0 +1,76 @@
+{
+  "model": "random_forest_v1",
+  "threshold": 0.3395311640887397,
+  "n_windows": 5618,
+  "n_positive": 100,
+  "pr_auc": 0.9657518165564886,
+  "roc_auc": 0.9937767306995289,
+  "tp": 96,
+  "fp": 34,
+  "fn": 4,
+  "tn": 5484,
+  "precision": 0.7384615384615385,
+  "recall": 0.96,
+  "f1": 0.8347826086956522,
+  "validation_reference": {
+    "precision": 0.8055555555555556,
+    "recall": 0.9775280898876404,
+    "tp": 87,
+    "fp": 21,
+    "fn": 2
+  },
+  "recall_per_scenario": {
+    "bucket_enumeration": {
+      "windows": 21,
+      "detected": 20,
+      "recall": 0.952
+    },
+    "compromised_account": {
+      "windows": 23,
+      "detected": 21,
+      "recall": 0.913
+    },
+    "mass_download": {
+      "windows": 38,
+      "detected": 38,
+      "recall": 1.0
+    },
+    "off_hours_access": {
+      "windows": 18,
+      "detected": 17,
+      "recall": 0.944
+    }
+  },
+  "recall_per_variant": {
+    "bucket_enumeration/loud": {
+      "windows": 9.0,
+      "detected": 9.0,
+      "recall": 1.0
+    },
+    "bucket_enumeration/quiet": {
+      "windows": 12.0,
+      "detected": 11.0,
+      "recall": 0.917
+    },
+    "compromised_account/standard": {
+      "windows": 23.0,
+      "detected": 21.0,
+      "recall": 0.913
+    },
+    "mass_download/burst": {
+      "windows": 14.0,
+      "detected": 14.0,
+      "recall": 1.0
+    },
+    "mass_download/low_and_slow": {
+      "windows": 24.0,
+      "detected": 24.0,
+      "recall": 1.0
+    },
+    "off_hours_access/standard": {
+      "windows": 18.0,
+      "detected": 17.0,
+      "recall": 0.944
+    }
+  }
+}
