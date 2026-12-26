@@ -1,0 +1,35 @@
+{
+  "model_name": "random_forest_v1",
+  "family": "random_forest",
+  "params": {
+    "max_depth": 16,
+    "min_samples_leaf": 3,
+    "n_estimators": 200
+  },
+  "tag": "base",
+  "threshold": 0.3395311640887397,
+  "threshold_rule": "max_recall_at_precision>=0.80",
+  "features": [
+    "n_requests",
+    "log_bytes",
+    "n_objects",
+    "n_buckets",
+    "rate_403",
+    "offhours_share",
+    "n_list",
+    "n_ips",
+    "n_rare_ip",
+    "n_rare_bucket",
+    "bytes_vs_hist",
+    "hour_sin",
+    "hour_cos"
+  ],
+  "accounts": [],
+  "val_pr_auc": 0.9789814308280951,
+  "val_precision": 0.8055555555555556,
+  "val_recall": 0.9775280898876404,
+  "val_tp": 87,
+  "val_fp": 21,
+  "val_fn": 2,
+  "seed": 42
+}
