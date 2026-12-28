@@ -1,4 +1,4 @@
-# Scénarios du jeu de données (P2)
+# Scénarios du jeu de données (Ahmed Rida)
 
 Jeu **simulé** : 8 comptes de service, 4 buckets, **25 jours** (2026-11-11 → 2026-12-05, UTC).
 Unité d'analyse : un compte sur une fenêtre de 5 minutes. Une fenêtre est positive (`label = 1`) si elle

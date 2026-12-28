@@ -24,7 +24,7 @@ META = ["window_id", "account", "window_start", "split"]
 
 
 def load_events(path):
-    """Read events from the JSONL file (P2) or from a CSV exported by extract.py (Wazuh).
+    """Read events from the JSONL file (Ahmed Rida) or from a CSV exported by extract.py (Wazuh).
     Always returns the same columns: event_time, account, action, bucket,
     object_key, bytes, status_code, src_ip."""
     path = Path(path)

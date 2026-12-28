@@ -1,4 +1,4 @@
-# Architecture et intégration Wazuh (P1)
+# Architecture et intégration Wazuh (Aya)
 
 ```mermaid
 flowchart LR

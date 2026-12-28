@@ -1,4 +1,4 @@
-# Synthèse : détection d’exfiltration dans un stockage objet
+# Synthèse de Ghalia : variables, modèles, seuil et résultats
 
 ## Cas et données
 Le service surveillé est un stockage objet simulé, utilisé par 8 comptes de service sur 4 buckets (`backups`, `clients-pii`, `logs`, `public-assets`). Le risque étudié est l'exfiltration : par exemple, un compte compromis qui copie des données clients ou des sauvegardes.
