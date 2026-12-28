@@ -86,14 +86,10 @@ python src/score.py      # features + frozen model -> results/ml_predictions.jso
 ### Open the comparison app
 
 ```bash
-git checkout origin/p4-streamlit -- app.py
 streamlit run app.py
 ```
 
-Upload `results/alertes_test.json` in the sidebar to compare the Wazuh rules with the model.
-
-> [!IMPORTANT]
-> `app.py` currently lives on the `p4-streamlit` branch, which is why the first command is needed.
+The app loads `results/alertes_test.json` by default; another export can be uploaded in the sidebar.
 
 ### Regenerate the data or retrain
 
