@@ -11,7 +11,7 @@
 
 **ENSAM Casablanca** • Cybersecurity and Cloud Computing, 2nd year • 2026-2027
 
-[Context](#context) • [Overview](#overview) • [Getting started](#getting-started) • [ML pipeline](#ml-pipeline) • [Run with Wazuh](#run-with-wazuh) • [Results](#results) • [Resources](#resources)
+[Context](#context) • [Overview](#overview) • [Getting started](#getting-started) • [Dataset](#dataset) • [ML pipeline](#ml-pipeline) • [Run with Wazuh](#run-with-wazuh) • [Results](#results) • [Resources](#resources)
 
 </div>
 
@@ -107,6 +107,92 @@ Training uses only the train and validation days. It writes `model_base.joblib` 
 
 > [!WARNING]
 > For the demo, **do not rerun `train.py`** — use the frozen files. `evaluate.py` and `score.py` verify SHA-256 checksums and refuse to run if the model or threshold changed. `evaluate.py` also refuses a second run, so the test set is evaluated exactly once.
+
+## Dataset
+
+Fully simulated object-storage access logs spanning **2026-11-11 → 2026-12-05** (25 whole days, UTC, seed `42`).
+
+| | |
+|---|---:|
+| Service accounts / buckets | 8 / 4 |
+| Events | 104,032 |
+| 5-minute windows (≥ 1 event) | 27,589 |
+| Positive windows | 446 (1.62%) |
+| Malicious episodes | 111 |
+
+Chronological split (whole days):
+
+| Split | Days | Windows | Positives |
+|---|---:|---:|---:|
+| Train | 15 (11-11 → 11-25) | 16,563 | 257 |
+| Validation | 5 (11-26 → 11-30) | 5,408 | 89 |
+| Test | 5 (12-01 → 12-05) | 5,618 | 100 |
+
+> [!NOTE]
+> The dataset is entirely simulated. It does not represent real organization traffic or real attack telemetry.
+
+### Malicious scenarios
+
+| Scenario | Variants | What it does |
+|---|---|---|
+| Mass download | `burst`, `low_and_slow` | Frequent reads (visible to counting rules) or fewer but very large downloads (visible via bytes) |
+| Bucket enumeration | `loud`, `quiet` | `ListBucket` / `GetObject` with `403` and `404` across buckets |
+| Off-hours access | — | Office account using its usual IP and buckets during 00:00–05:00 UTC |
+| Compromised account | — | Source IP and buckets outside its normal set, mixed read/list/write/delete |
+
+### Benign look-alikes
+
+Noisy but legitimate profiles make the task realistic. All are labeled `normal`:
+
+- Nightly backup (`svc-backup`, ~02:00 UTC) and Saturday restore test (~04:00 UTC)
+- Analytics batch (`svc-analytics`, weekday ~14:00 UTC)
+- Month-end billing peak (`svc-billing`, 11-30 and 12-01) and Monday billing run
+- Weekly report (`svc-reporting`, Friday PII/log reads)
+- Short bursts of legitimate `403` responses
+- Rare internal `10.10.20.x` source addresses
+
+### Labeling
+
+- Unit: `window_id = account@YYYY-MM-DDTHH:MM`, minutes floored to 5, UTC.
+- A window is positive (`label = 1`) if it contains at least one malicious event; otherwise `0`.
+- `scenario` is the dominant malicious scenario for positive windows, `normal` otherwise.
+- One label per window. Labels and scenario names are never written into `events.jsonl`; the QA attack manifest is never sent to Wazuh.
+
+### Scripts
+
+| Script | Purpose |
+|---|---|
+| `src/common.py` | Shared UTC, seed, split and `window_id` helpers (used by all parts) |
+| `src/generate_logs.py` | Generate `events.jsonl`, `labels.csv`, `attack_manifest.csv` |
+| `src/make_sample.py` | One-day integration sample (`events_sample.jsonl`, `labels_sample.csv`) |
+| `src/dataset_stats.py` | Control statistics (`data/dataset_stats.md`) |
+| `src/validate_dataset.py` | Contract, leakage, integrity and determinism checks |
+
+Reproduce everything from the repo root:
+
+```bash
+python src/generate_logs.py --out data
+python src/make_sample.py --data data
+python src/validate_dataset.py --data data --determinism
+python src/dataset_stats.py --data data
+```
+
+The generator uses separate seeded random streams (`42:baseline`, `42:noisy`, `42:attacks`) so changing attack scenarios does not alter benign traffic. Validation exits non-zero on any contract violation.
+
+### Interface contracts
+
+Event fields: `log_source`, `event_time`, `account`, `action`, `bucket`, `object_key`, `bytes`, `status_code`, `src_ip`.
+Label fields: `window_id`, `account`, `window_start`, `label`, `scenario`.
+
+See [docs/dataset.md](docs/dataset.md) for provenance and field details, [docs/scenarios.md](docs/scenarios.md) for scenario descriptions, and `data/dataset_stats.md` for the generated control statistics.
+
+### Limits
+
+- Synthetic data; conclusions apply only to the generated behavior.
+- 446 positive windows overall, 100 in test.
+- Byte distributions are simulated, not calibrated from real cloud telemetry.
+- Month-end billing peak appears in validation and test only (a smaller Monday version appears in training).
+- Fixed scenario set, not an exhaustive cloud-threat taxonomy.
 
 ## ML pipeline
 
