@@ -166,7 +166,7 @@ with tab_compare:
     long = recall.reset_index().melt("scenario", var_name="Détection", value_name="Rappel (%)")
     st.altair_chart(
         alt.Chart(long).mark_bar().encode(
-            x=alt.X("scenario:N", title=None, axis=alt.Axis(labelAngle=0, labelLimit=200)),
+            x=alt.X("scenario:N", title=None, axis=alt.Axis(labelAngle=0, labelOverlap=False, labelExpr="split(datum.label, ' ')")),
             xOffset=alt.XOffset("Détection:N", sort=CONFIGS),
             y=alt.Y("Rappel (%):Q", scale=alt.Scale(domain=[0, 100])),
             color=alt.Color("Détection:N", sort=CONFIGS, legend=alt.Legend(orient="top", title=None)),
