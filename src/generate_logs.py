@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""P2 - Simulated object-storage access logs + window labels (deterministic).
+"""Ahmed Rida - Simulated object-storage access logs + window labels (deterministic).
 
 Usage:
     python src/generate_logs.py --out data

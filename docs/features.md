@@ -1,4 +1,4 @@
-# Variables du modèle (P3)
+# Variables du modèle (Ghalia)
 
 Unité d'analyse : un compte de service sur une fenêtre de 5 minutes (`window_id` = `compte@AAAA-MM-JJTHH:MM`, UTC, calculé avec `common.window_id`).
 Toutes les variables viennent de `event_time` (jamais du timestamp Wazuh) et n'utilisent que des informations disponibles à la fin de la fenêtre. Code : `src/prepare.py`.

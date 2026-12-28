@@ -1,7 +1,7 @@
 """Shared helpers for the whole team (wazuh-ml-cloud).
 
 Everything here is UTC. `window_id` is THE shared function from the interface
-contract: P1, P3 and P4 must import it instead of re-implementing it.
+contract: Aya, Ghalia and Ayoub must import it instead of re-implementing it.
 
     from common import window_id
     window_id("svc-backup", "2026-12-15T13:12:41Z")  # -> "svc-backup@2026-12-15T13:10"

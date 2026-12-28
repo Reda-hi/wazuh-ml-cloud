@@ -192,7 +192,7 @@ See [docs/dataset.md](docs/dataset.md) for provenance and field details, [docs/s
 
 ## ML pipeline
 
-This section describes the machine-learning half of the project. Detailed notes (in French) live in `docs/features.md` (features), `docs/decision.md` (model choice) and `docs/synthese_P3.md` (synthesis).
+This section describes the machine-learning half of the project. Detailed notes (in French) live in `docs/features.md` (features), `docs/decision.md` (model choice) and `docs/synthese.md` (synthesis).
 
 ### Analysis unit and split
 
@@ -208,8 +208,8 @@ This section describes the machine-learning half of the project. Detailed notes 
 | 2. Train | `python src/train.py` | logistic regression vs random forest, hyperparameter search, threshold. `results/val_results_base.csv`, `models/model_base.joblib`, `models/threshold_base.json` |
 | 3. Freeze | copy to `models/model.joblib` and `models/threshold.json` + `models/FROZEN.sha256` | frozen model and threshold (git tag `frozen-before-test`) |
 | 4. Evaluate | `python src/evaluate.py` | **once only** on test: `results/test_metrics.json`, `results/test_predictions.csv` (tag `evaluated-on-test`) |
-| 5. Score | `python src/score.py` | `results/ml_predictions.json` (one line per window, injected into Wazuh by P1) |
-| 6. Export P4 | `python src/export_predictions.py` | `results/predictions.csv` (`window_id, ml_score, threshold`) for Streamlit |
+| 5. Score | `python src/score.py` | `results/ml_predictions.json` (one line per window, injected into Wazuh by Aya) |
+| 6. Export for Ayoub | `python src/export_predictions.py` | `results/predictions.csv` (`window_id, ml_score, threshold`) for Streamlit |
 
 ### Model selection (validation only)
 
@@ -317,9 +317,9 @@ Project documentation, mostly in French:
 - [Architecture and alert export](docs/architecture.md)
 - [Dataset](docs/dataset.md) and [attack scenarios](docs/scenarios.md)
 - [Features](docs/features.md) and [model decision](docs/decision.md)
-- [Model results and error analysis](docs/synthese_P3.md)
+- [Model results and error analysis](docs/synthese.md)
 - [Wazuh documentation](https://documentation.wazuh.com/)
 
 ## Team
 
-Built by Aya (Wazuh integration), Reda-hi (dataset), Ghalia-Elko (features and model) and Ayoub (comparison app).
+Built by Aya (Wazuh integration), Ahmed Rida (dataset), Ghalia (features and model) and Ayoub (comparison app).

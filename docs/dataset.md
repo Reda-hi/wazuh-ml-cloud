@@ -1,4 +1,4 @@
-# Documentation du jeu de données (P2)
+# Documentation du jeu de données (Ahmed Rida)
 
 ## Provenance
 Jeu **entièrement simulé** par `src/generate_logs.py` (bibliothèque standard Python uniquement). Aucune donnée réelle.
@@ -9,7 +9,7 @@ le bruit de fond). Deux exécutions donnent des fichiers identiques octet par oc
 - **25 jours** entiers, UTC : du mercredi **2026-11-11** au samedi **2026-12-05**.
 - **104 032 événements**, 8 comptes, 4 buckets, **27 589 fenêtres** de 5 minutes contenant au moins un événement.
 - **446 fenêtres positives (1,62 %)**, 111 épisodes malveillants.
-- Découpage chronologique 60/20/20 par jours entiers (à utiliser tel quel par P3), défini dans `src/common.py` (`SPLIT_DAYS`, `split_of`) :
+- Découpage chronologique 60/20/20 par jours entiers (à utiliser tel quel par Ghalia), défini dans `src/common.py` (`SPLIT_DAYS`, `split_of`) :
 
 | Découpage | Jours | Dates | Fenêtres | Positives | Taux |
 |---|---|---|---|---|---|

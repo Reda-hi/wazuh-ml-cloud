@@ -1,4 +1,4 @@
-"""export_predictions.py - test scores in P4's format: window_id, ml_score, threshold.
+"""export_predictions.py - test scores for Ayoub: window_id, ml_score, threshold.
 Reads results/test_predictions.csv (already produced by evaluate.py): nothing is re-evaluated."""
 import json
 import pandas as pd
