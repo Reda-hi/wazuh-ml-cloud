@@ -1,67 +1,67 @@
-# Synthèse de Ghalia : variables, modèles, seuil et résultats
+# Ghalia's synthesis: features, models, threshold and results
 
-## Cas et données
-Le service surveillé est un stockage objet simulé, utilisé par 8 comptes de service sur 4 buckets (`backups`, `clients-pii`, `logs`, `public-assets`). Le risque étudié est l'exfiltration : par exemple, un compte compromis qui copie des données clients ou des sauvegardes.
+## Case and data
+The monitored service is a simulated object store used by 8 service accounts across 4 buckets (`backups`, `clients-pii`, `logs`, `public-assets`). The risk studied is exfiltration: for example, a compromised account copying customer data or backups.
 
-Exfiltration de données détectée par un volume inhabituel de lectures dans des journaux d'accès au stockage objet simulés. Unité d'analyse : un compte de service sur 5 minutes. 27 589 fenêtres, 446 positives (1,62 %). Découpage chronologique par jours entiers : entraînement 15 jours (257 positives), validation 5 jours (89), test 5 jours (100).
+Data exfiltration detected through unusual read volume in simulated object-storage access logs. Unit of analysis: one service account over 5 minutes. 27,589 windows, 446 positive (1.62%). Chronological split by whole days: training 15 days (257 positives), validation 5 days (89), test 5 days (100).
 
-## Variables
-13 variables (détail dans `docs/features.md`) : volume et rythme (`n_requests`, `log_bytes`, `n_objects`, `n_buckets`, `n_list`, `n_ips`), refus (`rate_403`), horaire (`offhours_share`, `hour_sin`, `hour_cos`) et écart au comportement habituel du compte, calculé sur l'historique seul (`n_rare_ip`, `n_rare_bucket`, `bytes_vs_hist`). Aucune étiquette ni nom de scénario n'entre dans les variables.
+## Features
+13 features (details in `docs/features.md`): volume and rhythm (`n_requests`, `log_bytes`, `n_objects`, `n_buckets`, `n_list`, `n_ips`), denials (`rate_403`), time of day (`offhours_share`, `hour_sin`, `hour_cos`) and deviation from the account's usual behavior, computed from history only (`n_rare_ip`, `n_rare_bucket`, `bytes_vs_hist`). No label or scenario name enters the features.
 
-## Modèles et hyperparamètres
-Deux modèles entraînés sur les mêmes données d'entraînement, comparés sur la même validation (critère : PR-AUC, adaptée aux positifs rares), graine 42.
+## Models and hyperparameters
+Two models trained on the same training data and compared on the same validation set (criterion: PR-AUC, suited to rare positives), seed 42.
 
-| Modèle | Grille | Meilleure configuration | PR-AUC validation |
+| Model | Grid | Best configuration | Validation PR-AUC |
 |---|---|---|---|
-| Régression logistique (standardisation, `class_weight=balanced`) | C ∈ {0,01 ; 0,1 ; 1 ; 10 ; 100} | C = 10 | 0,823 |
-| Forêt aléatoire (`class_weight=balanced_subsample`) | `n_estimators` {200, 400} × `max_depth` {None, 8, 16} × `min_samples_leaf` {1, 3, 5} | 200 arbres, profondeur 16, 3 échantillons min. par feuille | 0,979 |
+| Logistic regression (standardization, `class_weight=balanced`) | C in {0.01, 0.1, 1, 10, 100} | C = 10 | 0.823 |
+| Random forest (`class_weight=balanced_subsample`) | `n_estimators` {200, 400} x `max_depth` {None, 8, 16} x `min_samples_leaf` {1, 3, 5} | 200 trees, depth 16, minimum 3 samples per leaf | 0.979 |
 
-La forêt aléatoire est retenue. Une variante ajoutant le compte (one-hot) donne 0,985 pour la forêt avec les mêmes TP/FP/FN en validation : elle est écartée au profit du modèle plus simple.
+The random forest is selected. A variant adding the account (one-hot) gives 0.985 for the forest, with the same TP/FP/FN on validation: it is dropped in favor of the simpler model.
 
-## Seuil
-Seuil 0,3395 : rappel maximal avec une précision d'au moins 0,8 sur la validation (TP 87, FP 21, FN 2, précision 0,806, rappel 0,978). Modèle et seuil ont été figés (empreintes SHA-256, tag git `frozen-before-test`) avant toute évaluation sur le test.
+## Threshold
+Threshold 0.3395: maximum recall with a precision of at least 0.8 on validation (TP 87, FP 21, FN 2, precision 0.806, recall 0.978). The model and threshold were frozen (SHA-256 checksums, git tag `frozen-before-test`) before any evaluation on the test set.
 
-## Résultats sur le test (une seule évaluation)
-PR-AUC 0,966. TP 96, FP 34, FN 4, TN 5 484. Précision 0,738, rappel 0,960, F1 0,835.
+## Test results (single evaluation)
+PR-AUC 0.966. TP 96, FP 34, FN 4, TN 5,484. Precision 0.738, recall 0.960, F1 0.835.
 
-| Scénario | Détectées / positives |
+| Scenario | Detected / positive |
 |---|---|
 | mass_download | 38 / 38 (burst 14/14, low_and_slow 24/24) |
 | bucket_enumeration | 20 / 21 (loud 9/9, quiet 11/12) |
 | off_hours_access | 17 / 18 |
 | compromised_account | 21 / 23 |
 
-Erreurs : 22 des 34 fausses alertes tombent le 1er décembre, jour du pic de facturation de fin de mois, et 18 concernent `svc-billing`. C'est cohérent avec un comportement bénin rare, jamais vu en entraînement (seule sa version réduite du lundi y figure). Parmi les 4 cas manqués, 3 sont des fenêtres de 1 à 2 requêtes (probablement un seul événement malveillant au milieu d'une activité normale, indiscernable à cette échelle) et 1 est une fenêtre hors horaires de 6 requêtes (score 0,033).
+Errors: 22 of the 34 false alerts fall on 1 December, the day of the month-end billing peak, and 18 involve `svc-billing`. This is consistent with a rare benign behavior never seen in training (only its reduced Monday version appears there). Of the 4 missed cases, 3 are windows with 1 to 2 requests (probably a single malicious event among normal activity, indistinguishable at this scale) and 1 is an off-hours window with 6 requests (score 0.033).
 
-## Comparaison avec les règles Wazuh de référence
-Les deux configurations sont évaluées sur les mêmes 5 618 fenêtres de test, avec les mêmes étiquettes. Une fenêtre compte une seule fois, même si elle reçoit plusieurs alertes. La configuration « règles + ML » signale une fenêtre dès qu'une règle de référence (100101, 100102, 100110, 100111) ou la règle ML (100201) se déclenche.
+## Comparison with the reference Wazuh rules
+Both configurations are evaluated on the same 5,618 test windows, with the same labels. A window counts once, even if it receives several alerts. The "rules + ML" configuration flags a window as soon as a reference rule (100101, 100102, 100110, 100111) or the ML rule (100201) fires.
 
-| Configuration | Détectées (sur 100) | Manquées | Fausses alertes | Précision | Rappel |
+| Configuration | Detected (out of 100) | Missed | False alerts | Precision | Recall |
 |---|---|---|---|---|---|
-| Règles seules | 63 | 37 | 119 | 0,346 | 0,630 |
-| Règles + ML | 99 | 1 | 139 | 0,416 | 0,990 |
-| ML seul | 96 | 4 | 34 | 0,738 | 0,960 |
+| Rules only | 63 | 37 | 119 | 0.346 | 0.630 |
+| Rules + ML | 99 | 1 | 139 | 0.416 | 0.990 |
+| ML only | 96 | 4 | 34 | 0.738 | 0.960 |
 
-| Scénario | Règles seules | Règles + ML | ML seul |
+| Scenario | Rules only | Rules + ML | ML only |
 |---|---|---|---|
-| Téléchargement massif | 13 / 38 | 38 / 38 | 38 / 38 |
-| Énumération de buckets | 9 / 21 | 20 / 21 | 20 / 21 |
-| Accès hors horaires | 18 / 18 | 18 / 18 | 17 / 18 |
-| Compte compromis | 23 / 23 | 23 / 23 | 21 / 23 |
+| Mass download | 13 / 38 | 38 / 38 | 38 / 38 |
+| Bucket enumeration | 9 / 21 | 20 / 21 | 20 / 21 |
+| Off-hours access | 18 / 18 | 18 / 18 | 17 / 18 |
+| Compromised account | 23 / 23 | 23 / 23 | 21 / 23 |
 
-**Apport du ML.** L'ajout du ML détecte 36 fenêtres suspectes de plus, au prix de 20 fausses alertes supplémentaires. L'écart le plus net concerne les téléchargements lents (`low_and_slow`) : les règles en voient 1 sur 24, le ML 24 sur 24.
+**What the ML adds.** Adding the ML detects 36 more suspicious windows, at the cost of 20 additional false alerts. The clearest gap concerns slow downloads (`low_and_slow`): the rules see 1 out of 24, the ML 24 out of 24.
 
-**Cas où les décisions diffèrent.** Dans la fenêtre `svc-reporting@2026-12-03T19:10`, le compte fait 35 requêtes et lit environ 40 Go de sauvegardes. Aucune règle ne se déclenche, car 100110 attend 50 lectures. Le modèle, qui tient compte du volume en octets, donne un score de 0,993.
+**A case where the decisions differ.** In window `svc-reporting@2026-12-03T19:10`, the account makes 35 requests and reads about 40 GB of backups. No rule fires, because 100110 waits for 50 reads. The model, which takes the byte volume into account, gives a score of 0.993.
 
-**Ce que les règles apportent encore.** Trois fenêtres suspectes sont vues par les règles mais pas par le ML : un accès hors horaires (score 0,033) et deux cas de compte compromis signalés par l'adresse inconnue (scores 0,003 et 0,232). Une seule fenêtre échappe aux deux : une énumération de `svc-analytics` le 05/12 à 20:40.
+**What the rules still contribute.** Three suspicious windows are seen by the rules but not by the ML: an off-hours access (score 0.033) and two compromised-account cases flagged by the unknown address (scores 0.003 and 0.232). Only one window escapes both: an enumeration by `svc-analytics` on 05/12 at 20:40.
 
-**Fausses alertes.** Les règles en produisent 119, contre 34 pour le ML, dont 14 communes. La règle de téléchargement massif (100110) intervient dans 56 de ces fenêtres. Garder les deux réduit les cas manqués, mais ne réduit pas la charge d'analyse : le ML ajoute des alertes et ne filtre pas celles des règles.
+**False alerts.** The rules produce 119, against 34 for the ML, 14 of them in common. The mass-download rule (100110) is involved in 56 of these windows. Keeping both reduces missed cases, but does not reduce the analysis workload: the ML adds alerts and does not filter those of the rules.
 
-## Limites
-- Un événement qui déclenche 100101 ou 100102 n'entre pas dans les compteurs de 100110 et 100111, ce qui peut réduire les détections des règles de fréquence.
-- Données simulées par des lois simples : les conclusions se limitent aux scénarios générés.
-- Seulement 100 positives en test : un écart de quelques fenêtres peut venir du hasard.
-- La précision baisse de 0,806 (validation) à 0,738 (test) : hyperparamètres et seuil ont été choisis sur la validation, donc ses chiffres sont légèrement optimistes, et le pic de fin de mois n'existe qu'en validation et en test.
-- Le seuil est fragile : sur la validation la précision (0,806) dépasse à peine la cible (0,8). La courbe de l'effet du seuil dans Streamlit montre ce compromis.
-- Les variables d'historique exigent les jours précédents (démarrage à froid, 200 événements minimum par compte).
-- L'exploration initiale des variables (médianes par scénario) a porté sur tout le jeu, test compris. Elle était descriptive et n'a servi ni à choisir un modèle ni à régler le seuil, mais il faut le signaler.
+## Limits
+- An event that triggers 100101 or 100102 does not enter the counters of 100110 and 100111, which can reduce the detections of the frequency rules.
+- Simulated data generated from simple laws: conclusions are limited to the generated scenarios.
+- Only 100 test positives: a difference of a few windows can be due to chance.
+- Precision drops from 0.806 (validation) to 0.738 (test): hyperparameters and threshold were chosen on validation, so its figures are slightly optimistic, and the month-end peak exists only in validation and test.
+- The threshold is fragile: on validation, precision (0.806) barely exceeds the target (0.8). The threshold-effect curve in Streamlit shows this trade-off.
+- History features require previous days (cold start, minimum 200 events per account).
+- The initial feature exploration (medians per scenario) covered the whole dataset, test included. It was descriptive and was not used to choose a model or tune the threshold, but it should be disclosed.
