@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ahmed Rida - Simulated object-storage access logs + window labels (deterministic).
+"""Ahmed Rida: generate deterministic simulated object-storage logs and labels.
 
 Usage:
     python src/generate_logs.py --out data
@@ -33,7 +33,7 @@ ACTIONS = ["GetObject", "ListBucket", "PutObject", "DeleteObject"]
 START_EPOCH = int(START_DATE.timestamp())
 DAY = 86400
 
-# Global volume knob, calibrated so the full dataset has about 60,000 events.
+# Baseline activity scale; the full dataset also includes noise and attack events.
 BASELINE_SCALE = 1.0
 
 

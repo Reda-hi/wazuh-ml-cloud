@@ -1,4 +1,4 @@
-# Ghalia's synthesis: features, models, threshold and results
+# Synthesis: features, models, threshold and results (Ghalia)
 
 ## Case and data
 The monitored service is a simulated object store used by 8 service accounts across 4 buckets (`backups`, `clients-pii`, `logs`, `public-assets`). The risk studied is exfiltration: for example, a compromised account copying customer data or backups.

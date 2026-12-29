@@ -4,6 +4,10 @@
 
 **Detect simulated cloud-storage exfiltration with Wazuh rules and machine learning**
 
+**ENSAM Casablanca — Département Génie Informatique**<br>
+**Filière Cybersécurité et Cloud Computing — 2ème année**<br>
+**Année universitaire : 2026–2027**
+
 ![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776ab?style=flat-square&logo=python&logoColor=white)
 ![Wazuh 4.14](https://img.shields.io/badge/Wazuh-4.14-005571?style=flat-square)
 ![scikit-learn 1.10](https://img.shields.io/badge/scikit--learn-1.10-f7931e?style=flat-square&logo=scikitlearn&logoColor=white)
@@ -13,7 +17,7 @@
 
 </div>
 
-This project compares threshold-based Wazuh rules with a random-forest model for detecting suspicious activity in object-storage access logs. It generates synthetic S3-style events, scores each service account in five-minute windows, and can send batch predictions to Wazuh for side-by-side analysis.
+This project compares threshold-based Wazuh rules with a random-forest model for detecting suspicious activity in object-storage access logs. It generates synthetic S3-style events, scores each service account in five-minute windows, and supports batch prediction replay into Wazuh for side-by-side analysis.
 
 > [!NOTE]
 > All activity and results are simulated. Predictions are computed in batch, not in real time; the reported metrics do not represent production performance.
@@ -82,6 +86,8 @@ streamlit run app.py
 
 The app loads the included `results/alertes_test.json` by default. You can upload another Wazuh alert export in the sidebar. It compares rules-only, rules-plus-ML, and ML-only results, and lets you inspect windows and their source events.
 
+For a fresh Wazuh run, exporting alerts is a manual step: run the `curl` example in [Architecture and Wazuh setup](docs/architecture.md), then upload the resulting export in the app sidebar.
+
 ## Dataset
 
 The deterministic generator creates synthetic object-storage activity from **2026-11-11 through 2026-12-05 UTC**.
@@ -113,6 +119,8 @@ python src/dataset_stats.py --data data
 
 `src/prepare.py` builds one feature row per window. `src/train.py` compares logistic regression and random forest using training and validation data only; it writes candidate artifacts such as `models/model_base.joblib` and `models/threshold_base.json` without replacing the committed frozen model.
 
+`src/prepare.py` reads an existing JSONL event file or CSV event export and extracts model features from it; it does not fetch events from Wazuh. The Wazuh alert export example uses `curl` (see [Architecture and Wazuh setup](docs/architecture.md)). If “extraction” means retrieving events from Wazuh, that step is currently manual rather than a Python script.
+
 The selected random forest uses 200 trees, maximum depth 16, and a minimum of three samples per leaf. Its validation PR-AUC is 0.979. The alert threshold, 0.3395, was selected on validation data to maximize recall while meeting a minimum precision of 0.8.
 
 The test evaluation artifacts are included in `results/`. `src/evaluate.py` protects the one-time test evaluation and requires the frozen model and threshold. Do not use the test results to tune the model or threshold.
@@ -127,6 +135,10 @@ For the replay, copy `src/replay.py` as `replay.py`, `data/events.jsonl` as `eve
 sudo python3 replay.py --in events.jsonl --out /var/log/cloudsim/access.log --split test --speed 30
 tr -d '\r' < ml_predictions.json | sudo tee -a /var/log/cloudsim/access.log > /dev/null
 ```
+
+`src/score.py` writes prediction records to a local JSONL file; it does not connect to Wazuh. The `tee` command above is the manual handoff: it appends those records to the monitored log so the Wazuh agent can collect them. There is no separate Python sender in the current project.
+
+In short, both Wazuh data transfers are manual: alerts are exported with `curl`, and ML predictions are appended to the agent's monitored log with `tee`.
 
 The main reference rules are `100101` (off-hours access), `100102` (unusual source IP), `100110` (high read frequency), and `100111` (repeated denials). Rules `100200` and `100201` receive ML predictions and alert on positive predictions. Frequency rules depend on event arrival time, so replay timing affects their results.
 
