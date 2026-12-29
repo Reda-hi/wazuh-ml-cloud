@@ -1,0 +1,8 @@
+# Same bytes on every OS: frozen hashes and dataset hashes are computed on LF files.
+* text=auto eol=lf
+*.joblib binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.zip binary
