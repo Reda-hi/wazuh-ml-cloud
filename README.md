@@ -43,14 +43,14 @@ flowchart LR
 
 ## Quick start
 
-Python 3.12 or later is required. Dependencies, including scikit-learn 1.10.0 for the committed model, are pinned in `requirements.txt`.
+Use Python 3.12 for the committed model; its dependencies, including scikit-learn 1.10.0, are pinned in `requirements.txt`.
 
 ### Linux and macOS
 
 ```bash
 git clone https://github.com/Reda-hi/wazuh-ml-cloud.git
 cd wazuh-ml-cloud
-python3 -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
@@ -63,7 +63,7 @@ The model checksum is calculated from the exact bytes of `models/threshold.json`
 git -c core.autocrlf=false clone https://github.com/Reda-hi/wazuh-ml-cloud.git
 cd wazuh-ml-cloud
 git config core.autocrlf false
-python -m venv .venv
+py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 ```

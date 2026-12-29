@@ -2,4 +2,6 @@ __pycache__/
 *.py[cod]
 *.pyc
 venv/
+.venv/
 data/features*.csv
+/jury_analytics/analyze_dataset.py
