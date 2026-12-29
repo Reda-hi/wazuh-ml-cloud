@@ -9,7 +9,7 @@ le bruit de fond). Deux exécutions donnent des fichiers identiques octet par oc
 - **25 jours** entiers, UTC : du mercredi **2026-11-11** au samedi **2026-12-05**.
 - **104 032 événements**, 8 comptes, 4 buckets, **27 589 fenêtres** de 5 minutes contenant au moins un événement.
 - **446 fenêtres positives (1,62 %)**, 111 épisodes malveillants.
-- Découpage chronologique 60/20/20 par jours entiers (à utiliser tel quel par Ghalia), défini dans `src/common.py` (`SPLIT_DAYS`, `split_of`) :
+- Découpage chronologique 60/20/20 par jours entiers, défini dans `src/common.py` (`SPLIT_DAYS`, `split_of`) :
 
 | Découpage | Jours | Dates | Fenêtres | Positives | Taux |
 |---|---|---|---|---|---|
@@ -38,14 +38,13 @@ Conventions à connaître :
   (Le contrat montrait `svcbackup` dans l'exemple de log et `svc-backup` dans `window_id` : on retient `svc-backup` partout.)
 - `ListBucket` : `object_key` vaut `""` (chaîne vide) ; `bytes` est la taille de la liste (400 à 6 000 octets).
 - `DeleteObject` et toute requête refusée (403) ou introuvable (404) : `bytes = 0`.
-- `window_id` = `compte@AAAA-MM-JJTHH:MM`, minutes arrondies à 5 vers le bas, calculé avec `common.window_id()` (une seule fonction pour tout le monde).
+- `window_id` = `compte@AAAA-MM-JJTHH:MM`, minutes arrondies à 5 vers le bas, calculé avec la fonction commune `common.window_id()`.
 - Heures hors horaires : `[20h, 24h[` et `[0h, 6h[` UTC (`common.is_off_hours`).
 - 8 comptes : ip fixe `10.10.10.x` (ex. `svc-backup` = `10.10.10.30`).
 
 ## Méthode d'étiquetage
 Le générateur marque chaque événement malveillant en mémoire (jamais écrit dans les logs). Une fenêtre vaut `label = 1` si elle contient au moins un
-événement malveillant, `0` sinon. `scenario` est `normal` ou le scénario dominant de la fenêtre. Les étiquettes sont calculées avec la même
-fonction `window_id` que celle imposée aux autres, puis `validate_dataset.py` vérifie que `labels.csv` couvre exactement les fenêtres des logs.
+événement malveillant, `0` sinon. `scenario` est `normal` ou le scénario dominant de la fenêtre. Les étiquettes sont calculées avec la même fonction `window_id` que celle utilisée dans le reste du pipeline, puis `validate_dataset.py` vérifie que `labels.csv` couvre exactement les fenêtres des logs.
 
 ## Cas bénins bruyants et scénarios malveillants
 Voir `docs/scenarios.md` (7 profils bénins bruyants, 4 scénarios dont 2 variantes pour `mass_download` et `bucket_enumeration`).

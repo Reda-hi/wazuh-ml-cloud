@@ -2,7 +2,7 @@
 """Extract a one-day sample (events + labels) from the full dataset.
 
 Default day: among TRAIN weekdays (so the sample never shows validation/test days), the day whose windows contain the most distinct malicious scenarios
-(ties -> most positive windows -> earliest), so the sample is useful to Aya and Ghalia.
+(ties -> most positive windows -> earliest), so the sample includes a broad set of scenarios.
 
     python src/make_sample.py --data data
     python src/make_sample.py --data data --day 2026-11-25

@@ -1,7 +1,7 @@
-"""Shared helpers for the whole team (wazuh-ml-cloud).
+"""Shared helpers for the wazuh-ml-cloud pipeline.
 
-Everything here is UTC. `window_id` is THE shared function from the interface
-contract: Aya, Ghalia and Ayoub must import it instead of re-implementing it.
+All time handling uses UTC. `window_id` is the canonical implementation used
+throughout the project.
 
     from common import window_id
     window_id("svc-backup", "2026-12-15T13:12:41Z")  # -> "svc-backup@2026-12-15T13:10"

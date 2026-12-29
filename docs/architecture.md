@@ -38,7 +38,7 @@ flowchart LR
 | 100200, 100201 | Prédiction reçue ; alerte si `ml_pred = 1` |
 
 ## Reproduire la démonstration
-Sur `cloud-src`, avec `events.jsonl`, `replay.py` et `ml_predictions.json` dans le dossier personnel.
+Sur `cloud-src`, copiez `src/replay.py` sous le nom `replay.py`, `data/events.jsonl` sous le nom `events.jsonl` et `results/ml_predictions.json` sous le nom `ml_predictions.json` dans le même dossier.
 Vérifier d'abord qu'aucun rejeu ne tourne (`pgrep -af replay.py`).
 
 ```bash
